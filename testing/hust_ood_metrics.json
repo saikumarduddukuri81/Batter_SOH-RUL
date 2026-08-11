@@ -1,0 +1,15 @@
+{
+  "SOH": {
+    "RMSE": 0.018142024256816533,
+    "MAE": 0.0066956238701347,
+    "R2": 0.9640991058360653
+  },
+  "RUL": {
+    "RMSE": 88.8167895187669,
+    "MAE": 68.65390313788907,
+    "R2": 0.5534802028564161
+  },
+  "n_rows": 146120,
+  "n_cells": 77,
+  "model_dir": "/Users/poojithalukka/Documents/Battery_soh_shrikar/models"
+}

@@ -1,0 +1,39 @@
+{
+  "SOH": {
+    "RMSE": 0.011614325306482218,
+    "MAE": 0.009448179117551258,
+    "R2": 0.9149647260624821
+  },
+  "RUL": {
+    "RMSE": 93.39855163418893,
+    "MAE": 57.602517239950096,
+    "R2": 0.7796625807014179
+  },
+  "n_train_rows": 21221,
+  "n_holdout_rows": 5711,
+  "train_vehicles": [
+    "vehicle_1",
+    "vehicle_2",
+    "vehicle_3",
+    "vehicle_4",
+    "vehicle_5",
+    "vehicle_6",
+    "vehicle_7",
+    "vehicle_8",
+    "vehicle_9",
+    "vehicle_10",
+    "vehicle_11",
+    "vehicle_12",
+    "vehicle_13",
+    "vehicle_14",
+    "vehicle_15"
+  ],
+  "holdout_vehicles": [
+    "vehicle_16",
+    "vehicle_17",
+    "vehicle_18",
+    "vehicle_19"
+  ],
+  "chemistry": "NMC",
+  "dataset": "BatICM"
+}

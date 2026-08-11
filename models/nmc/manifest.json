@@ -1,0 +1,50 @@
+{
+  "chemistry": "NMC",
+  "plsr_features": [
+    "Q_retention",
+    "Q_window",
+    "deltaQ_Wk",
+    "Variance"
+  ],
+  "xgb_features": [
+    "EFC_k",
+    "Minimum",
+    "Skewness",
+    "Kurtosis",
+    "Early_Capacity",
+    "Capacity_Delta",
+    "R_internal",
+    "dT_dt",
+    "CC_CV_Ratio",
+    "Abuse_Flag"
+  ],
+  "train_vehicles": [
+    "vehicle_1",
+    "vehicle_2",
+    "vehicle_3",
+    "vehicle_4",
+    "vehicle_5",
+    "vehicle_6",
+    "vehicle_7",
+    "vehicle_8",
+    "vehicle_9",
+    "vehicle_10",
+    "vehicle_11",
+    "vehicle_12",
+    "vehicle_13",
+    "vehicle_14",
+    "vehicle_15"
+  ],
+  "holdout_vehicles": [
+    "vehicle_16",
+    "vehicle_17",
+    "vehicle_18",
+    "vehicle_19"
+  ],
+  "artifacts": [
+    "stacker_sklearn.joblib",
+    "soh_xgb.json",
+    "rul_xgb.json",
+    "nmc_holdout_metrics.json"
+  ]
+}

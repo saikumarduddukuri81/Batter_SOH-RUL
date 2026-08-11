@@ -1,0 +1,49 @@
+{
+  "plsr_features": [
+    "Q_retention",
+    "Q_window",
+    "deltaQ_Wk",
+    "Variance"
+  ],
+  "xgb_features": [
+    "EFC_k",
+    "Minimum",
+    "Skewness",
+    "Kurtosis",
+    "Early_Capacity",
+    "Capacity_Delta",
+    "R_internal",
+    "dT_dt",
+    "CC_CV_Ratio",
+    "Abuse_Flag"
+  ],
+  "training_meta": {
+    "n_train": 126369,
+    "n_val": 21546,
+    "plsr_features": [
+      "Q_retention",
+      "Q_window",
+      "deltaQ_Wk",
+      "Variance"
+    ],
+    "xgb_features": [
+      "EFC_k",
+      "Minimum",
+      "Skewness",
+      "Kurtosis",
+      "Early_Capacity",
+      "Capacity_Delta",
+      "R_internal",
+      "dT_dt",
+      "CC_CV_Ratio",
+      "Abuse_Flag"
+    ],
+    "soh_xgb_best_iteration": 999,
+    "rul_xgb_best_iteration": 701
+  },
+  "artifacts": [
+    "stacker_sklearn.joblib",
+    "soh_xgb.json",
+    "rul_xgb.json"
+  ]
+}

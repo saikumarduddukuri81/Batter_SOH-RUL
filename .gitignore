@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Heavy Raw and Intermediate Datasets
+data/NMC_data/
+data/raw/
+data/processed_data/*.pkl
+data/processed_data/*.parquet
+data/processed_data/features/
+data/processed_data/hust_features/
+data/processed_data/baticm_features/
+
+# Log files
+*.log
